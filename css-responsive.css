@@ -1,0 +1,87 @@
+/* =====================================================================
+   responsive.css — breakpoints
+   ===================================================================== */
+
+@media (max-width: 1280px) {
+  .hero__panel { display: none; }
+}
+@media (max-width: 1180px) {
+  .nav__links a { padding: 10px 9px; font-size: 13.5px; }
+}
+
+@media (max-width: 1024px) {
+  .about { grid-template-columns: 1fr; }
+  .skills, .project-grid, .cert-grid { grid-template-columns: repeat(2, 1fr); }
+  .spot { grid-template-columns: 1fr; }
+  .spot__media { min-height: 0; aspect-ratio: 16 / 9; }
+  .spot__media::after { background: linear-gradient(180deg, transparent 60%, var(--charcoal)); }
+  .honors { grid-template-columns: repeat(3, 1fr); }
+  .m-grid { grid-template-columns: 1fr; }
+  .hero__hex { width: 140px; opacity: .6; }
+}
+
+/* mobile nav */
+@media (max-width: 1240px) {
+  [data-theme="light"] .nav__links { background: rgba(247, 249, 252, .98); }
+  .nav__toggle { display: block; position: relative; z-index: 2; }
+  .nav__links {
+    position: fixed; inset: 0; flex-direction: column; justify-content: center; align-items: center; gap: 6px;
+    background: rgba(12, 12, 12, .97); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s;
+  }
+  .nav.is-open .nav__links { opacity: 1; visibility: visible; }
+  .nav__links a { font: 800 30px/1.1 var(--f-display); text-transform: uppercase; letter-spacing: .02em; padding: 10px 20px; }
+  .nav__links a::after { left: 20px; right: 20px; bottom: 2px; }
+  .nav.is-open { background: transparent; box-shadow: none; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .section__title { font-size: clamp(30px, 9vw, 60px); overflow-wrap: anywhere; }
+  .contact__title { font-size: clamp(32px, 9.4vw, 60px); }
+  .js .tl.reveal-left, .js .tl.reveal-right { transform: translateY(30px); }
+  .js .tl.is-in { transform: none; }
+  .skills, .project-grid, .cert-grid, .about__cards, .toolbox__groups { grid-template-columns: 1fr; }
+  .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  .stat-strip li { padding: 22px 12px 18px 0 !important; border-right: 0; border-bottom: 1px solid var(--line-light); }
+  .honors { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+  .honor--wide { grid-column: span 2; }
+  .honor__desc { max-height: none; opacity: 1; margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .hero__hex { display: none; }
+  .hero__title { margin-bottom: 20px; }
+  .hero__cta .btn { flex: 1 1 100%; justify-content: center; }
+  .contact__links { grid-template-columns: 1fr; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin-inline: calc(var(--pad) * -1); padding-inline: var(--pad); scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+  .filter { flex: 0 0 auto; }
+  .filters__count { display: none; }
+
+  /* timeline: single column */
+  .timeline::before, .timeline__fill { left: 9px; }
+  .tl, .tl:nth-child(odd) { width: 100%; margin-left: 0; padding: 0 0 30px 38px; }
+  .tl__dot, .tl:nth-child(odd) .tl__dot { left: 0; right: auto; }
+
+  .lightbox { grid-template-columns: 1fr; padding: 60px 8px 80px; }
+  .lightbox__nav { position: absolute; bottom: 64px; }
+  .lightbox__nav--prev { left: 16px; }
+  .lightbox__nav--next { right: 16px; }
+  .lightbox__tools { gap: 12px; font-size: 11px; }
+  .footer { justify-content: center; text-align: center; }
+  .modal { padding: 0; }
+  .modal__panel { max-height: 100vh; max-height: 100dvh; border-radius: 0; }
+  .to-top { right: 14px; bottom: 14px; }
+}
+
+@media (max-width: 420px) {
+  .honors { grid-template-columns: 1fr; grid-auto-rows: 240px; }
+  .honor--wide, .honor--tall { grid-column: auto; grid-row: span 1; }
+  .hero__type { font-size: 12.5px; }
+}
+
+/* touch devices: show honor descriptions without hover */
+@media (hover: none) {
+  .honor__desc { max-height: none; opacity: 1; margin-top: 6px; }
+  .cert__zoom { opacity: 1; transform: none; }
+}
+
+@media (max-width: 480px) { .switch { height: 36px; min-width: 36px; padding: 0 9px; font-size: 13px; } .switch--theme { width: 36px; padding: 0; } .nav__name { font-size: 15px; } }
