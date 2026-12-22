@@ -36,6 +36,10 @@
     ? `<img src="${url(p.cover)}" alt="${esc(p.title)} — screenshot" loading="lazy" decoding="async" class="${cls}">`
     : `<div class="ph">${PLACEHOLDERS[p.placeholder] || PLACEHOLDERS.intel}<span class="ph__label">${App.t("ui.illus")}</span></div>`;
 
+  /* PDF report: one cover thumbnail that opens the PDF in a new tab */
+  const pdfThumb = p => `<a class="pdf-thumb" href="${url(p.pdf.src)}" target="_blank" rel="noopener" aria-label="${App.t("ui.openPdf").replace(" ↗", "")}: ${esc(F(p, "title"))}">
+      <img src="${url(p.cover)}" alt="" loading="lazy" decoding="async"></a>`;
+
   /* ---------- spotlight (first featured project) ---------- */
   const featured = projects.find(p => p.featured);
   function render() {
@@ -63,14 +67,14 @@
   /* ---------- evidence cards ---------- */
   grid.innerHTML = projects.filter(p => p !== featured).map((p, i) => `
     <article class="evidence reveal" style="--d:${i % 3}" data-cats="${esc(p.category.join(" "))}">
-      <div class="evidence__media${p.doc ? " evidence__media--doc" : ""}">${media(p)}${p.video ? `<span class="media-badge">${App.t("ui.demo")}</span>` : ""}${p.doc ? `<span class="media-badge">${App.t(p.id === "apt" ? "ui.report" : "ui.guide")} · ${(p.images || []).length} ${App.lang === "ar" ? "صفحة" : "pages"}</span>` : ""}</div>
+      <div class="evidence__media${p.doc ? " evidence__media--doc" : ""}${p.pdf ? " evidence__media--pdf" : ""}">${p.pdf ? pdfThumb(p) : media(p)}${p.video ? `<span class="media-badge">${App.t("ui.demo")}</span>` : ""}${p.doc ? `<span class="media-badge">${App.t("ui.guide")} · ${(p.images || []).length} ${App.lang === "ar" ? "صفحة" : "pages"}</span>` : ""}${p.pdf ? `<span class="media-badge">${App.t("ui.report")} · ${App.t("ui.pages", { n: p.pdf.pages })}</span>` : ""}</div>
       <div class="evidence__body">
         <p class="evidence__meta">${p.category.map(c => `<b class="${c === "ai-security" ? "ai" : ""}">${cat(c)}</b>`).join(" · ")} <span>${esc(F(p, "year"))}</span></p>
         <h3>${esc(F(p, "title"))}</h3>
         <p class="evidence__sub">${esc(F(p, "subtitle"))}</p>
         <p class="evidence__summary">${esc(F(p, "summary"))}</p>
         <ul class="tags">${p.tech.slice(0, 5).map(t => `<li>${esc(t)}</li>`).join("")}${p.tech.length > 5 ? `<li>+${p.tech.length - 5}</li>` : ""}</ul>
-        <button class="evidence__open" data-open="${esc(p.id)}" aria-label="${App.t(p.doc ? (p.id === "apt" ? "ui.readReport" : "ui.read") : "ui.view")}: ${esc(F(p, "title"))}">${App.t(p.doc ? (p.id === "apt" ? "ui.readReport" : "ui.read") : "ui.view")}</button>
+        <button class="evidence__open" data-open="${esc(p.id)}" aria-label="${App.t(p.doc ? "ui.read" : "ui.view")}: ${esc(F(p, "title"))}">${App.t(p.doc ? "ui.read" : "ui.view")}</button>
       </div>
     </article>`).join("");
 
@@ -143,6 +147,13 @@
         </div>
         <p class="m-gallery__cap"><span id="mCap">${esc(imgs[0].cap)}</span>${imgs.length > 1 && !p.doc ? ` <span class="m-count" id="mCount">${App.t("ui.page", { a: 1, b: imgs.length })}</span>` : ""}</p>
         ${imgs.length > 1 ? `<div class="m-thumbs">${imgs.map((im, i) => `<button class="${i ? "" : "is-active"}" data-thumb="${i}" aria-label="${esc(im.cap)}"><img src="${url(im.thumb || im.src)}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
+      </div>` : p.pdf ? `
+      <div class="m-report">
+        ${pdfThumb(p)}
+        <div class="m-report__info">
+          <p>${App.t("ui.report")} · ${App.t("ui.pages", { n: p.pdf.pages })}</p>
+          <a class="btn btn--primary btn--sm" href="${url(p.pdf.src)}" target="_blank" rel="noopener">${App.t("ui.openPdf")}</a>
+        </div>
       </div>` : `
       <div class="m-gallery"><div class="m-gallery__main" style="cursor:default">${media(p)}</div>
       <p class="m-gallery__cap">${App.t("ui.noshots")}</p></div>`}

@@ -57,7 +57,7 @@
     "lb.zoom": "تكبير", "lb.open": "فتح الأصل ↗",
 
     /* dynamic UI */
-    "ui.view": "عرض المشروع", "ui.read": "تصفّح الدليل", "ui.page": "صفحة {a} من {b}", "ui.prev": "السابق", "ui.next": "التالي", "ui.guide": "دليل", "ui.report": "تقرير", "ui.readReport": "تصفّح التقرير", "ui.featured": "مشروع مميز", "ui.demo": "▶ فيديو توضيحي",
+    "ui.view": "عرض المشروع", "ui.read": "تصفّح الدليل", "ui.page": "صفحة {a} من {b}", "ui.prev": "السابق", "ui.next": "التالي", "ui.guide": "دليل", "ui.report": "تقرير", "ui.pages": "{n} صفحة", "ui.featured": "مشروع مميز", "ui.demo": "▶ فيديو توضيحي",
     "ui.count": "{a} من {b} مشاريع", "ui.overview": "نظرة عامة", "ui.problem": "المشكلة", "ui.impl": "التنفيذ التقني",
     "ui.tech": "الأدوات والتقنيات", "ui.contrib": "مساهمتي", "ui.outcomes": "النتائج", "ui.links": "روابط",
     "ui.more": "عرض {n} أخرى", "ui.noshots": "لا توجد لقطات شاشة في مجلد المشروع، لذلك يظهر رسم توضيحي.",
@@ -69,7 +69,7 @@
     "btn.lang": "English", "btn.langLabel": "Switch to English", "btn.themeDark": "الوضع الداكن", "btn.themeLight": "الوضع الفاتح"
   };
   const EN = {
-    "ui.view": "View project", "ui.read": "Read the guide", "ui.page": "Page {a} of {b}", "ui.prev": "Previous", "ui.next": "Next", "ui.guide": "Guide", "ui.report": "Report", "ui.readReport": "Read the report", "ui.featured": "Featured project", "ui.demo": "▶ Demo video",
+    "ui.view": "View project", "ui.read": "Read the guide", "ui.page": "Page {a} of {b}", "ui.prev": "Previous", "ui.next": "Next", "ui.guide": "Guide", "ui.report": "Report", "ui.pages": "{n} pages", "ui.featured": "Featured project", "ui.demo": "▶ Demo video",
     "ui.count": "{a} of {b} projects", "ui.overview": "Overview", "ui.problem": "Problem addressed", "ui.impl": "Technical implementation",
     "ui.tech": "Tools & technologies", "ui.contrib": "My contribution", "ui.outcomes": "Outcomes", "ui.links": "Links",
     "ui.more": "Show {n} more", "ui.noshots": "No screenshots in the project folder — category illustration shown.",
