@@ -214,7 +214,7 @@ window.PORTFOLIO = {
       year: "2026",
       caseNo: "",
       cover: "malware-report-cover.jpg",
-      pdf: { src: "project-Malware-Analysis-Report-by-Shouq-Althubaiti.pdf", pages: 34 },
+      report: { pages: 34 },
       images: [],
       summary: "A full malware analysis report on a ValleyRAT sample tagged SilverFox, taken from MalwareBazaar and analysed in an isolated Windows 10 VM. It moves from static and dynamic analysis to IOCs, MITRE ATT&CK mapping, recommendations, and YARA and Sigma rules for detection.",
       problem: "SOC teams need behaviour-level understanding of active threats, not just hashes, to build detections that last. The report shows how the sample hides, runs and persists, and turns that into indicators and rules a SOC can use.",
@@ -230,7 +230,7 @@ window.PORTFOLIO = {
       contribution: "Individual report written during the Advanced Cybercrime and Digital Forensics Bootcamp at Tuwaiq Academy.",
       outcomes: ["34-page report with IOCs", "YARA and Sigma detection rules"],
       stats: [["34", "pages"], ["49/68", "VirusTotal detections"]],
-      links: [{ label: "Open the PDF", href: "project-Malware-Analysis-Report-by-Shouq-Althubaiti.pdf" }]
+      links: []
     },
     {
       id: "killchain",
