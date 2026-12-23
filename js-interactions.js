@@ -162,7 +162,21 @@
     flow: '<rect x="2.5" y="4" width="6" height="4.5" rx="1"/><rect x="15.5" y="4" width="6" height="4.5" rx="1"/><rect x="9" y="15.5" width="6" height="4.5" rx="1"/><path d="M8.5 6.2h7M18.5 8.5v3.5H12v3.5M5.5 8.5v3.5H12"/>',
     terminal: '<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m6.5 9.5 3 2.5-3 2.5M11.5 15h6"/>',
     chipSpark: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3M12 9l.9 2.1 2.1.9-2.1.9L12 15l-.9-2.1L9 12l2.1-.9L12 9Z"/>',
-    eyeBox: '<path d="M3 7V4h3M18 4h3v3M21 17v3h-3M6 20H3v-3"/><path d="M5 12s2.5-4.5 7-4.5 7 4.5 7 4.5-2.5 4.5-7 4.5S5 12 5 12Z"/><circle cx="12" cy="12" r="2"/>'
+    eyeBox: '<path d="M3 7V4h3M18 4h3v3M21 17v3h-3M6 20H3v-3"/><path d="M5 12s2.5-4.5 7-4.5 7 4.5 7 4.5-2.5 4.5-7 4.5S5 12 5 12Z"/><circle cx="12" cy="12" r="2"/>',
+    diskSearch: '<path d="M4 4h16v7M4 4v16h7"/><circle cx="11" cy="11" r="3.5"/><circle cx="16.5" cy="16.5" r="3.2"/><path d="m19 19 2.5 2.5"/>',
+    rules: '<path d="M5 2.5h10l4 4v15H5v-19Z"/><path d="M8.5 9h4M8.5 13h3M8.5 17h3M13.5 15l1.7 1.7 3-3.2"/>',
+    logs: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M6.5 8.5h1M10 8.5h7.5M6.5 12h1M10 12h7.5M6.5 15.5h1M10 15.5h4.5"/>',
+    modelShield: '<path d="M12 3 4.5 6v5.5c0 4.4 3.2 8 7.5 9.5 4.3-1.5 7.5-5.1 7.5-9.5V6L12 3Z"/><circle cx="12" cy="8.5" r="1.4"/><circle cx="9" cy="14" r="1.4"/><circle cx="15" cy="14" r="1.4"/><path d="m11.3 9.8-1.6 2.9M12.7 9.8l1.6 2.9M10.4 14h3.2"/>',
+    code: '<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.8 4.5l-3.6 15"/>',
+    fileSearch: '<path d="M18 10V6.5l-4-4H5v19h6"/><path d="M14 2.5v4h4"/><circle cx="15.5" cy="15.5" r="3.5"/><path d="m18.2 18.2 3 3"/>',
+    activity: '<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M5.5 13h3l2-5 3 8 2-3h3"/>',
+    globeCheck: '<path d="M20.8 10A9 9 0 1 0 12 21"/><path d="M3 12h9M12 3c-5 5-5 13 0 18M12 3c2.3 2.3 3.500 5 3.700 7.500M14 17.500l2.500 2.500 5-5.500"/>',
+    radar: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.300 5.700"/><circle cx="12" cy="12" r="1"/><path d="M8.500 15.500h.01"/>',
+    lan: '<rect x="8.500" y="3" width="7" height="5" rx="1"/><rect x="2.500" y="16" width="7" height="5" rx="1"/><rect x="14.500" y="16" width="7" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
+    target: '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.500"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>',
+    proxy: '<rect x="2.500" y="4" width="19" height="16" rx="2"/><path d="M2.500 8.500h19M7 12.500h9M13.500 10.500l2.500 2M17 16.500H8M10.500 18.500 8 16.500"/>',
+    browserHook: '<rect x="2.500" y="4" width="19" height="16" rx="2"/><path d="M2.500 8.500h19M13.500 11v4a2.500 2.500 0 0 1-5 0v-1l-1.200 1.200"/>',
+    key: '<circle cx="7.500" cy="15.500" r="4.500"/><path d="M10.800 12.200 20 3M16 7l3 3M13.500 9.500l2 2"/>'
   };
   const toolGrid = $("#toolGrid");
   function renderTools() {

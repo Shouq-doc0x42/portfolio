@@ -348,17 +348,35 @@ window.PORTFOLIO = {
     ]},
     { group: "Forensic & memory analysis", items: [
       { name: "Magnet AXIOM", icon: "layersSearch", usedIn: "Digital Examiner's Guide", logos: [{ src: "tools-magnet-axiom.png", light: true }] },
-      { name: "Volatility3", icon: "ram", usedIn: "SceneMind", logos: [{ src: "tools-volatility3.png", light: true }] }
+      { name: "Volatility3", icon: "ram", usedIn: "SceneMind", logos: [{ src: "tools-volatility3.png", light: true }] },
+      { name: "Autopsy", icon: "diskSearch", note: "Disk image analysis" }
     ]},
     { group: "Network, SOC & incident response", items: [
       { name: "Wireshark", icon: "packets", logos: [{ src: "tools-wireshark.png" }] },
       { name: "Wazuh", icon: "shieldPulse", usedIn: "AMAN-AI", logos: [{ src: "tools-wazuh.png" }] },
       { name: "TheHive + Cortex + MISP", icon: "hexNodes", note: "Set up organizations, ran Cortex analyzers on IOCs and managed cases", logos: [{ src: "tools-thehive.png" }, { src: "tools-cortex.png", light: true }, { src: "tools-misp.png", light: true }] }
     ]},
+    { group: "Detection engineering", items: [
+      { name: "YARA + Sigma", icon: "rules", usedIn: "ValleyRAT report" },
+      { name: "Sysmon + auditd", icon: "logs", usedIn: "AMAN-AI" },
+      { name: "ModelScan", icon: "modelShield", ai: true, usedIn: "AMAN-AI" }
+    ]},
     { group: "Malware analysis & reverse engineering", items: [
       { name: "Static + Dynamic Malware Analysis", icon: "bug", usedIn: "Noriben Visualizer" },
+      { name: "IDA Pro", icon: "code", usedIn: "ValleyRAT report" },
+      { name: "PEStudio + Detect It Easy", icon: "fileSearch", usedIn: "ValleyRAT report" },
+      { name: "Procmon + Noriben", icon: "activity", usedIn: "Noriben Visualizer" },
+      { name: "VirusTotal + Hybrid Analysis", icon: "globeCheck", usedIn: "ValleyRAT report" },
       { name: "ANY.RUN", icon: "sandbox", logos: [{ src: "tools-anyrun.png" }] },
       { name: "Jadx", icon: "apk", logos: [{ src: "tools-jadx.png" }] }
+    ]},
+    { group: "Penetration testing", items: [
+      { name: "Nmap", icon: "radar", note: "Port and service scanning" },
+      { name: "Netdiscover", icon: "lan", note: "Host discovery on local networks (ARP)" },
+      { name: "Metasploit Framework", icon: "target", note: "Exploitation and validation" },
+      { name: "Burp Suite", icon: "proxy", note: "Web application testing" },
+      { name: "BeEF (beef-xss)", icon: "browserHook", note: "Browser and XSS testing" },
+      { name: "Hydra", icon: "key", note: "Login and password auditing" }
     ]},
     { group: "Drone & IoT", items: [
       { name: "AirData + UAV Viewer", icon: "drone", usedIn: "HUDHUD", logos: [{ src: "tools-airdata.png", light: true }] },
