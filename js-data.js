@@ -366,12 +366,12 @@ window.PORTFOLIO = {
       { name: "Jadx", icon: "apk", logos: [{ src: "tools-jadx.png" }] }
     ]},
     { group: "Penetration testing", items: [
-      { name: "Nmap", icon: "radar", note: "Port and service scanning" },
-      { name: "Netdiscover", icon: "lan", note: "Host discovery on local networks (ARP)" },
-      { name: "Metasploit Framework", icon: "target", note: "Exploitation and validation" },
-      { name: "Burp Suite", icon: "proxy", note: "Web application testing" },
-      { name: "BeEF (beef-xss)", icon: "browserHook", note: "Browser and XSS testing" },
-      { name: "Hydra", icon: "key", note: "Login and password auditing" }
+      { name: "Nmap", icon: "radar", note: "Port and service scanning", logos: [{ src: "tools-nmap.png", light: true }] },
+      { name: "Netdiscover", icon: "lan", note: "Host discovery on local networks (ARP)", logos: [{ src: "tools-netdiscover.png", light: true }] },
+      { name: "Metasploit Framework", icon: "target", note: "Exploitation and validation", logos: [{ src: "tools-metasploit.png", light: true }] },
+      { name: "Burp Suite", icon: "proxy", note: "Web application testing", logos: [{ src: "tools-burp-suite.png" }] },
+      { name: "BeEF (beef-xss)", icon: "browserHook", note: "Browser and XSS testing", logos: [{ src: "tools-beef.png", light: true }] },
+      { name: "Hydra", icon: "key", note: "Login and password auditing", logos: [{ src: "tools-hydra.png", light: true }] }
     ]},
     { group: "Drone & IoT", items: [
       { name: "AirData + UAV Viewer", icon: "drone", usedIn: "HUDHUD", logos: [{ src: "tools-airdata.png", light: true }] },
