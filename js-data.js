@@ -348,8 +348,7 @@ window.PORTFOLIO = {
     ]},
     { group: "Forensic & memory analysis", items: [
       { name: "Magnet AXIOM", icon: "layersSearch", usedIn: "Digital Examiner's Guide", logos: [{ src: "tools-magnet-axiom.png", light: true }] },
-      { name: "Volatility3", icon: "ram", usedIn: "SceneMind", logos: [{ src: "tools-volatility3.png", light: true }] },
-      { name: "Autopsy", icon: "diskSearch", note: "Disk image analysis" }
+      { name: "Volatility3", icon: "ram", usedIn: "SceneMind", logos: [{ src: "tools-volatility3.png", light: true }] }
     ]},
     { group: "Network, SOC & incident response", items: [
       { name: "Wireshark", icon: "packets", logos: [{ src: "tools-wireshark.png" }] },
@@ -363,10 +362,6 @@ window.PORTFOLIO = {
     ]},
     { group: "Malware analysis & reverse engineering", items: [
       { name: "Static + Dynamic Malware Analysis", icon: "bug", usedIn: "Noriben Visualizer" },
-      { name: "IDA Pro", icon: "code", usedIn: "ValleyRAT report" },
-      { name: "PEStudio + Detect It Easy", icon: "fileSearch", usedIn: "ValleyRAT report" },
-      { name: "Procmon + Noriben", icon: "activity", usedIn: "Noriben Visualizer" },
-      { name: "VirusTotal + Hybrid Analysis", icon: "globeCheck", usedIn: "ValleyRAT report" },
       { name: "ANY.RUN", icon: "sandbox", logos: [{ src: "tools-anyrun.png" }] },
       { name: "Jadx", icon: "apk", logos: [{ src: "tools-jadx.png" }] }
     ]},
