@@ -474,7 +474,7 @@ window.PORTFOLIO = {
     { type: "work", date: "Jun 2024 – Aug 2024", title: "Digital Forensics Associate (Summer Trainee)", org: "Criminal Evidence Department — Medina", desc: "360-hour Information Crimes program. Documented forensic imaging and acquisition, kept 100% Chain of Custody compliance, handled multiple cases daily and wrote forensic reports supporting legal decisions." },
     { type: "train", date: "Jan 2026 – Apr 2026", title: "Cybercrime & Advanced Digital Forensics Bootcamp", org: "Tuwaiq Academy", desc: "360 hours of intensive training. Outstanding Student and Best Project Award (Cyber Kill Chain). Built SceneMind with her team." },
     { type: "cert", date: "Jun – Jul 2026", title: "eCDFP · CLLMSP · CHTAP · CLLMSE", org: "INE Security · Red Team Leaders", desc: "Digital forensics professional certification and LLM security professional and expert certifications." },
-    { type: "work", date: "Jun 2026 – Present", title: "Trainer Assistant — Cybercrime & Advanced Digital Forensics Bootcamp", org: "Tuwaiq Academy", desc: "Guides participants through hands-on labs, manages lab environments and provides career guidance." },
+    { type: "work", date: "Jun 2026 – Dec 2026", title: "Trainer Assistant — Cybercrime & Advanced Digital Forensics Bootcamp", org: "Tuwaiq Academy", desc: "Guided participants through hands-on labs, managed lab environments and provided career guidance." },
     { type: "work", date: "Aug 2026", title: "Guide (Mentor)", org: "NVIDIA × Tuwaiq Academy", desc: "Volunteer guide role." }
   ]
 };
